@@ -1,0 +1,12 @@
+{
+  "name": "candy-sweets",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "serve . -p 3000",
+    "build": "mkdir -p dist public; cp index.html style.css script.js dist/; cp -r assets dist/ 2>/dev/null || true; cp index.html style.css script.js public/; cp -r assets public/ 2>/dev/null || true"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
